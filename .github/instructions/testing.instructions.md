@@ -88,7 +88,7 @@ Tests in `[test file]` need updates for `[source file]` changes:
 
 ## Test Quality Indicators
 
-When tests are present, briefly verify:
+When tests are present, briefly verify them:
 
 - Tests cover the happy path
 - Tests cover at least one error/edge case
